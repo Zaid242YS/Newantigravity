@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visionary | Strategic Productivity</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Icons (Phosphor Icons for clean look) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar glass-panel">
+            <div class="brand">
+                <i class="ph-fill ph-strategy"></i>
+                Visionary<span>.</span>
+            </div>
+            
+            <ul class="nav-links">
+                <li class="nav-item active" data-tab="dashboard">
+                    <i class="ph ph-squares-four"></i>
+                    <span>Command Center</span>
+                </li>
+                <li class="nav-item" data-tab="strategy">
+                    <i class="ph ph-kanban"></i>
+                    <span>Strategy Board</span>
+                </li>
+                <li class="nav-item" data-tab="focus">
+                    <i class="ph ph-brain"></i>
+                    <span>Deep Work</span>
+                </li>
+                <li class="nav-item" data-tab="analytics">
+                    <i class="ph ph-chart-line-up"></i>
+                    <span>Metrics</span>
+                </li>
+            </ul>
+
+            <div style="margin-top: auto;">
+                <li class="nav-item">
+                    <i class="ph ph-gear"></i>
+                    <span>Settings</span>
+                </li>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content" id="main-view">
+            <!-- Dynamic Content Injected Here -->
+            <header class="header-section animate-fade-in">
+                <div>
+                    <div class="feature-badge badge-purple">Executive Overview</div>
+                    <h1>Good Morning, Leader.</h1>
+                    <p class="subtitle">Here is your strategic outlook for the day.</p>
+                </div>
+                <div class="user-profile">
+                    <button class="btn-primary" onclick="toggleZenMode()">
+                        <i class="ph ph-wind"></i> Enter Zen Mode
+                    </button>
+                </div>
+            </header>
+
+            <div class="dashboard-grid animate-fade-in" style="animation-delay: 0.1s;">
+                <div class="glass-card">
+                    <div class="feature-badge badge-blue">Focus Score</div>
+                    <div class="card-stat">87%</div>
+                    <p class="subtitle">Based on your deep work sessions today.</p>
+                </div>
+                
+                <div class="glass-card">
+                    <div class="feature-badge badge-purple">Critical Tasks</div>
+                    <div class="card-stat">3</div>
+                    <p class="subtitle">Strategic initiatives requiring immediate attention.</p>
+                </div>
+
+                <div class="glass-card">
+                    <div class="feature-badge badge-blue">Team Velocity</div>
+                    <div class="card-stat">+12%</div>
+                    <p class="subtitle">Week over week performance metric.</p>
+                </div>
+            </div>
+
+            <section class="glass-card animate-fade-in" style="animation-delay: 0.2s;">
+                <h2 class="card-title"><i class="ph ph-sparkle" style="color: var(--text-accent)"></i> AI Strategic Insight</h2>
+                <p style="color: var(--text-muted); margin-top: 1rem;">
+                    "Based on your recent activity, you are spending 40% of your time on operational tasks. 
+                    Consider delegating the quarter-end review to focus on the 2026 Vision Paper."
+                </p>
+                <div style="margin-top: 1.5rem; display: flex; gap: 1rem;">
+                    <button class="btn-primary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Accept Recommendation</button>
+                    <button class="btn-primary" style="background: transparent; border: 1px solid var(--border-glass); box-shadow: none;">Dismiss</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
